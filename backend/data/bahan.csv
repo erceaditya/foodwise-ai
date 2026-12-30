@@ -1,0 +1,46 @@
+id|nama|kategori|kulkas|ruang|simpan|kg_unit|harga_kg|alergen|en|alias
+bayam|Bayam|sayur|3|1|kulkas|0.25|20000||spinach leaves|bayam;bayam hijau
+kangkung|Kangkung|sayur|3|1|kulkas|0.25|16000||water spinach|kangkung
+sawi|Sawi hijau|sayur|5|2|kulkas|0.25|16000||mustard greens|sawi;sawi hijau;caisim;pokcoy;pakcoy
+kol|Kol|sayur|14|4|kulkas|0.8|12000||cabbage|kol;kubis
+wortel|Wortel|sayur|21|5|kulkas|0.1|18000||carrots|wortel
+brokoli|Brokoli|sayur|5|1|kulkas|0.3|40000||broccoli|brokoli;broccoli
+buncis|Buncis|sayur|7|2|kulkas|0.25|22000||green beans|buncis
+tauge|Tauge|sayur|2|1|kulkas|0.2|14000||bean sprouts|tauge;toge
+terong|Terong|sayur|7|3|kulkas|0.2|15000||eggplant|terong;terung
+timun|Timun|sayur|7|3|kulkas|0.2|14000||cucumber|timun;mentimun
+labu_siam|Labu siam|sayur|14|5|kulkas|0.3|12000||chayote|labu siam
+jagung|Jagung|sayur|5|2|kulkas|0.25|15000||corn on the cob|jagung;jagung manis
+kacang_panjang|Kacang panjang|sayur|5|2|kulkas|0.25|18000||long beans|kacang panjang
+kentang|Kentang|umbi|30|14|ruang|0.15|20000||potatoes|kentang
+tomat|Tomat|sayur|10|5|kulkas|0.1|18000||tomatoes|tomat
+cabai_merah|Cabai merah|bumbu|10|4|kulkas|0.1|60000||red chili peppers|cabai merah;cabe merah;cabai merah keriting
+cabai_rawit|Cabai rawit|bumbu|10|4|kulkas|0.1|70000||bird's eye chilies|cabai rawit;cabe rawit;rawit merah
+bawang_merah|Bawang merah|bumbu|45|30|ruang|0.25|40000||shallots|bawang merah
+bawang_putih|Bawang putih|bumbu|60|45|ruang|0.25|42000||garlic bulbs|bawang putih
+bawang_bombay|Bawang bombay|bumbu|45|21|ruang|0.2|35000||onions|bawang bombay;bawang bombai
+daun_bawang|Daun bawang|bumbu|7|2|kulkas|0.1|25000||scallions|daun bawang
+seledri|Seledri|bumbu|7|2|kulkas|0.05|30000||celery leaves|seledri
+jahe|Jahe|bumbu|30|14|ruang|0.1|40000||ginger root|jahe
+jeruk_nipis|Jeruk nipis|buah|21|7|kulkas|0.05|25000||limes|jeruk nipis
+ayam|Ayam|protein|2|0|kulkas|1.0|40000||raw chicken meat|ayam;daging ayam;ayam potong;ayam fillet;dada ayam;paha ayam
+daging_sapi|Daging sapi|protein|3|0|kulkas|0.5|140000||raw beef|daging sapi;sapi;has dalam;daging rendang;daging giling
+ikan|Ikan segar|protein|2|0|kulkas|0.5|45000|ikan|raw fish|ikan;ikan nila;ikan lele;ikan kembung;ikan bandeng;ikan tongkol
+udang|Udang|protein|2|0|kulkas|0.5|90000|udang|raw shrimp|udang
+telur|Telur|protein|28|10|kulkas|0.06|30000|telur|eggs|telur;telur ayam;telor
+tahu|Tahu|protein|4|1|kulkas|0.4|15000|kedelai|tofu blocks|tahu;tahu putih;tahu kuning
+tempe|Tempe|protein|5|2|kulkas|0.3|18000|kedelai|tempeh|tempe
+bakso|Bakso|protein|5|0|kulkas|0.5|60000|gluten|meatballs|bakso;baso
+sosis|Sosis|protein|7|0|kulkas|0.375|70000||sausages|sosis;sausage
+susu|Susu segar|susu|7|0|kulkas|1.0|20000|susu|milk carton|susu;susu segar;susu uht;fresh milk
+keju|Keju|susu|30|1|kulkas|0.165|120000|susu|cheese block|keju;cheddar;keju cheddar
+yogurt|Yogurt|susu|14|0|kulkas|0.25|40000|susu|yogurt cup|yogurt;yoghurt
+santan|Santan|bumbu|3|0|kulkas|0.2|35000||coconut milk|santan;santan kelapa
+roti|Roti tawar|pokok|7|4|ruang|0.4|40000|gluten|sliced bread|roti;roti tawar
+mie|Mi basah|pokok|4|1|kulkas|0.5|18000|gluten|fresh noodles|mie basah;mi basah;mie kuning;mie telur
+pisang|Pisang|buah|7|5|ruang|0.12|20000||bananas|pisang
+apel|Apel|buah|30|7|kulkas|0.18|35000||apples|apel
+jeruk|Jeruk|buah|21|7|kulkas|0.15|28000||oranges|jeruk;jeruk manis;jeruk medan
+pepaya|Pepaya|buah|5|3|kulkas|1.0|12000||papaya|pepaya;papaya
+mangga|Mangga|buah|7|4|kulkas|0.35|25000||mangoes|mangga
+semangka|Semangka|buah|5|7|kulkas|2.0|10000||watermelon|semangka

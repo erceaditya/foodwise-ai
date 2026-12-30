@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.db*
+data/foto_uji/
+.env

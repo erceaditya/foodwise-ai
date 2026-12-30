@@ -1,0 +1,355 @@
+{
+ "matcher": {
+  "persis": {
+   "akurasi": [
+    51.4,
+    41.0,
+    61.0
+   ],
+   "salah_kelas": 1.9,
+   "terlewat": 46.7,
+   "fp": 7.5,
+   "f1": 65.9
+  },
+  "fuzzy": {
+   "akurasi": [
+    73.3,
+    63.8,
+    81.9
+   ],
+   "salah_kelas": 1.9,
+   "terlewat": 24.8,
+   "fp": 2.5,
+   "f1": 83.2
+  },
+  "ml": {
+   "akurasi": [
+    77.1,
+    68.6,
+    84.8
+   ],
+   "salah_kelas": 2.9,
+   "terlewat": 20.0,
+   "fp": 7.5,
+   "f1": 84.4
+  },
+  "hybrid": {
+   "akurasi": [
+    84.8,
+    78.1,
+    91.4
+   ],
+   "salah_kelas": 1.9,
+   "terlewat": 13.3,
+   "fp": 5.0,
+   "f1": 89.9
+  },
+  "strata": {
+   "nama utuh": {
+    "n": 56,
+    "akurasi": 96.4
+   },
+   "singkatan": {
+    "n": 49,
+    "akurasi": 71.4
+   }
+  },
+  "keyakinan": {
+   "yakin": {
+    "n": 91,
+    "benar": 95.6
+   },
+   "periksa": {
+    "n": 2,
+    "benar": 100
+   }
+  },
+  "galat": [
+   {
+    "teks": "KGKG POTONG 200GR",
+    "label": "kangkung",
+    "prediksi": null
+   },
+   {
+    "teks": "WRTL BRASTAGI",
+    "label": "wortel",
+    "prediksi": null
+   },
+   {
+    "teks": "TRG UNGU KG",
+    "label": "terong",
+    "prediksi": null
+   },
+   {
+    "teks": "JGG MNS KUPAS",
+    "label": "jagung",
+    "prediksi": null
+   },
+   {
+    "teks": "KNTG GRANOLA KG",
+    "label": "kentang",
+    "prediksi": null
+   },
+   {
+    "teks": "SALMON FILLET 200G",
+    "label": "ikan",
+    "prediksi": null
+   },
+   {
+    "teks": "UDG KUPAS 200G",
+    "label": "udang",
+    "prediksi": null
+   },
+   {
+    "teks": "BASO SAPI 500G",
+    "label": "bakso",
+    "prediksi": "daging_sapi"
+   },
+   {
+    "teks": "SSIS SAPI BKR",
+    "label": "sosis",
+    "prediksi": "daging_sapi"
+   },
+   {
+    "teks": "FRESH MILK 950ML",
+    "label": "susu",
+    "prediksi": null
+   },
+   {
+    "teks": "SS SEGAR PLAIN 1L",
+    "label": "susu",
+    "prediksi": null
+   },
+   {
+    "teks": "YGRT STRAWBERRY",
+    "label": "yogurt",
+    "prediksi": null
+   },
+   {
+    "teks": "PSG AMBON SISIR",
+    "label": "pisang",
+    "prediksi": null
+   },
+   {
+    "teks": "JRK SUNKIST",
+    "label": "jeruk",
+    "prediksi": null
+   },
+   {
+    "teks": "MGG INDRAMAYU KG",
+    "label": "mangga",
+    "prediksi": null
+   },
+   {
+    "teks": "SMGK NON BIJI",
+    "label": "semangka",
+    "prediksi": null
+   },
+   {
+    "teks": "TEPUNG TERIGU 1KG",
+    "label": "-",
+    "prediksi": "terong"
+   },
+   {
+    "teks": "KACANG TANAH 250G",
+    "label": "-",
+    "prediksi": "kacang_panjang"
+   }
+  ]
+ },
+ "ocr": {
+  "bersih|mentah": {
+   "presisi": 93.1,
+   "recall": 84.6,
+   "f1": 88.6,
+   "harga": 99.5,
+   "median_ms": 807
+  },
+  "bersih|pra": {
+   "presisi": 93.1,
+   "recall": 84.6,
+   "f1": 88.6,
+   "harga": 99.5,
+   "median_ms": 1071
+  },
+  "miring_buram|mentah": {
+   "presisi": 92.9,
+   "recall": 81.7,
+   "f1": 86.9,
+   "harga": 90.3,
+   "median_ms": 801
+  },
+  "miring_buram|pra": {
+   "presisi": 93.1,
+   "recall": 84.6,
+   "f1": 88.6,
+   "harga": 99.5,
+   "median_ms": 1154
+  },
+  "bayangan|mentah": {
+   "presisi": 92.5,
+   "recall": 81.7,
+   "f1": 86.7,
+   "harga": 0.0,
+   "median_ms": 1235
+  },
+  "bayangan|pra": {
+   "presisi": 93.1,
+   "recall": 84.6,
+   "f1": 88.6,
+   "harga": 98.5,
+   "median_ms": 1143
+  },
+  "pudar|mentah": {
+   "presisi": 93.0,
+   "recall": 82.5,
+   "f1": 87.4,
+   "harga": 81.3,
+   "median_ms": 1075
+  },
+  "pudar|pra": {
+   "presisi": 93.1,
+   "recall": 84.2,
+   "f1": 88.4,
+   "harga": 65.8,
+   "median_ms": 1208
+  },
+  "berat|mentah": {
+   "presisi": 66.7,
+   "recall": 24.2,
+   "f1": 35.5,
+   "harga": 0.0,
+   "median_ms": 1484
+  },
+  "berat|pra": {
+   "presisi": 91.1,
+   "recall": 81.2,
+   "f1": 85.9,
+   "harga": 8.7,
+   "median_ms": 1587
+  }
+ },
+ "prakiraan": {
+  "naif": {
+   "mae": 0.588,
+   "wape": 47.4
+  },
+  "rata4": {
+   "mae": 0.475,
+   "wape": 38.3
+  },
+  "ses": {
+   "mae": 0.472,
+   "wape": 38.1
+  },
+  "otomatis": {
+   "mae": 0.479,
+   "wape": 38.6
+  },
+  "gb": {
+   "mae": 0.423,
+   "wape": 34.1
+  }
+ },
+ "resep": {
+  "n": 993,
+  "urgensi": {
+   "terpakai": [
+    72.4,
+    71.0,
+    73.8
+   ],
+   "kurang": 0.77
+  },
+  "lengkap": {
+   "terpakai": [
+    48.5,
+    46.9,
+    50.2
+   ],
+   "kurang": 0.64
+  },
+  "acak": {
+   "terpakai": [
+    34.8,
+    33.2,
+    36.4
+   ],
+   "kurang": 1.82
+  }
+ },
+ "simulasi": {
+  "boros 1.2-1.6": {
+   "tanpa": {
+    "beli": 127.7,
+    "buang_pct": 28.1,
+    "nilai": 965139,
+    "kurang_pct": 4.3
+   },
+   "z0": {
+    "beli": 86.1,
+    "buang_pct": 7.5,
+    "nilai": 246034,
+    "kurang_pct": 11.8
+   },
+   "z0.7": {
+    "beli": 94.4,
+    "buang_pct": 10.6,
+    "nilai": 374894,
+    "kurang_pct": 7.6
+   },
+   "z1.3": {
+    "beli": 99.4,
+    "buang_pct": 14.0,
+    "nilai": 509969,
+    "kurang_pct": 6.0
+   }
+  },
+  "boros 1.0-1.2": {
+   "tanpa": {
+    "beli": 100.2,
+    "buang_pct": 12.6,
+    "nilai": 388269,
+    "kurang_pct": 6.2
+   },
+   "z0": {
+    "beli": 86.1,
+    "buang_pct": 6.8,
+    "nilai": 226818,
+    "kurang_pct": 12.1
+   },
+   "z0.7": {
+    "beli": 94.2,
+    "buang_pct": 9.9,
+    "nilai": 349523,
+    "kurang_pct": 7.7
+   },
+   "z1.3": {
+    "beli": 98.9,
+    "buang_pct": 13.4,
+    "nilai": 489923,
+    "kurang_pct": 6.2
+   }
+  }
+ },
+ "kepatuhan": {
+  "0": {
+   "beli": 94.9,
+   "buang_pct": 11.7,
+   "nilai": 395833,
+   "kurang_pct": 8.2
+  },
+  "0.3": {
+   "beli": 95.5,
+   "buang_pct": 11.0,
+   "nilai": 382913,
+   "kurang_pct": 7.7
+  },
+  "0.9": {
+   "beli": 94.3,
+   "buang_pct": 10.3,
+   "nilai": 373567,
+   "kurang_pct": 7.3
+  }
+ }
+}

@@ -1,0 +1,40 @@
+Tumis kangkung|15|kangkung,bawang_merah,bawang_putih|cabai_rawit,tomat|Iris bawang dan cabai;Tumis bumbu sampai harum;Masukkan kangkung dan sedikit air;Bumbui, aduk 2 menit, angkat
+Sayur bening bayam|15|bayam,bawang_merah|jagung,tomat|Didihkan air bersama irisan bawang;Masukkan jagung sampai empuk;Tambahkan bayam dan garam;Angkat setelah bayam layu
+Capcay|25|sawi,wortel,bawang_putih|brokoli,bakso,kol,telur|Tumis bawang putih;Masukkan wortel dan sedikit air;Tambahkan sayuran lain;Bumbui dan masak sampai matang tetapi tetap renyah
+Sup ayam|45|ayam,wortel,kentang|daun_bawang,seledri,tomat,kol|Rebus ayam sampai matang dan buang buihnya;Masukkan wortel dan kentang;Bumbui garam, lada, dan bawang;Taburi daun bawang
+Orek tempe|20|tempe,bawang_merah,bawang_putih|cabai_merah|Potong tempe dan goreng setengah kering;Tumis bawang dan cabai;Masukkan tempe dan kecap;Aduk sampai bumbu meresap
+Tahu telur|20|tahu,telur|tauge,daun_bawang|Potong tahu;Kocok telur dan campur dengan tahu;Goreng sampai matang di kedua sisi;Sajikan dengan tauge
+Telur dadar sayur|10|telur|daun_bawang,wortel,kol,cabai_rawit|Iris halus sayuran;Kocok bersama telur dan garam;Goreng dengan api sedang sampai matang
+Balado terong|25|terong,cabai_merah,bawang_merah|tomat,bawang_putih|Goreng atau kukus terong;Haluskan cabai, bawang, dan tomat;Tumis bumbu sampai matang;Campurkan terong
+Tumis tauge tahu|15|tauge,tahu,bawang_putih|daun_bawang,cabai_merah|Goreng tahu sebentar;Tumis bawang;Masukkan tauge dan tahu;Aduk cepat 1-2 menit
+Sayur lodeh|35|santan,labu_siam,kacang_panjang|terong,tempe,jagung,kol|Tumis bumbu halus;Masukkan air dan sayuran keras;Tambahkan santan sambil diaduk;Masak sampai matang tanpa santan pecah
+Ayam goreng jahe|40|ayam,bawang_putih,jahe|jeruk_nipis|Lumuri ayam dengan jeruk nipis dan bumbu;Ungkep sampai matang;Goreng sampai kecokelatan
+Ikan bakar sambal|35|ikan,cabai_rawit,bawang_merah|tomat,jeruk_nipis|Bersihkan ikan dan lumuri jeruk nipis;Bakar sampai matang merata;Ulek cabai, bawang, dan tomat;Sajikan bersama
+Pepes ikan|45|ikan,tomat,bawang_merah|daun_bawang,cabai_rawit,jahe|Haluskan bumbu;Lumuri ikan dan tambahkan tomat;Bungkus rapat;Kukus sampai matang
+Udang saus mentega|20|udang,bawang_bombay,bawang_putih|jeruk_nipis|Bersihkan udang;Tumis bawang;Masukkan udang dan saus;Masak sampai udang berubah warna dan matang
+Tumis buncis daging|25|buncis,daging_sapi,bawang_putih|cabai_merah,bawang_bombay|Tumis bawang;Masukkan daging sampai matang;Tambahkan buncis dan sedikit air;Bumbui
+Sop daging|75|daging_sapi,wortel,kentang|daun_bawang,seledri,tomat|Rebus daging sampai empuk;Masukkan sayuran keras;Bumbui;Taburi seledri
+Mi goreng rumahan|20|mie,telur,bawang_putih|sawi,bakso,kol,sosis|Orak-arik telur;Tumis bawang dan isian;Masukkan mi dan kecap;Aduk rata
+Mi kuah bakso|25|mie,bakso,sawi|daun_bawang,tauge,seledri|Didihkan kaldu;Rebus bakso;Masukkan mi dan sawi;Sajikan dengan daun bawang
+Perkedel kentang|40|kentang,telur|daun_bawang,seledri,bawang_merah|Kukus dan haluskan kentang;Campur bumbu;Bentuk, celup telur;Goreng sampai kuning
+Bakwan sayur|25|kol,wortel|tauge,daun_bawang,jagung,udang|Iris sayuran;Campur dengan tepung dan air;Goreng per sendok sampai kering
+Bakwan jagung|25|jagung,telur|daun_bawang,seledri,bawang_merah|Sisir jagung;Campur dengan telur, tepung, dan bumbu;Goreng sampai keemasan
+Tumis brokoli bawang putih|15|brokoli,bawang_putih|wortel,udang,ayam|Rebus brokoli 1 menit;Tumis bawang putih;Masukkan brokoli dan bumbu;Aduk sebentar
+Acar timun wortel|15|timun,wortel|cabai_rawit,bawang_merah|Potong dadu sayuran;Campur cuka, gula, dan garam;Dinginkan sebelum disajikan
+Tumis labu siam|20|labu_siam,bawang_merah,bawang_putih|cabai_merah,udang|Iris korek api labu siam;Tumis bumbu;Masukkan labu siam dan sedikit air;Masak sampai empuk
+Tumis kacang panjang tempe|20|kacang_panjang,tempe,bawang_merah|cabai_merah,bawang_putih|Goreng tempe sebentar;Tumis bumbu;Masukkan kacang panjang;Aduk dengan tempe
+Opor ayam|60|ayam,santan,bawang_merah,bawang_putih|jahe,kentang|Tumis bumbu halus;Masukkan ayam;Tambahkan santan dan aduk;Masak sampai ayam matang
+Semur tahu telur|35|tahu,telur,bawang_merah|kentang,tomat|Rebus telur dan goreng tahu;Tumis bawang;Masukkan air, kecap, tahu, dan telur;Masak sampai meresap
+Nasi goreng sosis|15|sosis,telur,bawang_merah|daun_bawang,cabai_rawit,timun|Orak-arik telur;Tumis bawang dan sosis;Masukkan nasi dan kecap;Aduk rata
+Sup krim jagung|30|jagung,susu|bawang_bombay,wortel,ayam|Tumis bawang bombay;Masukkan jagung dan kaldu;Tambahkan susu dan kentalkan;Bumbui
+Roti panggang keju|10|roti,keju|telur,tomat|Isi roti dengan keju;Panggang sampai keju meleleh;Sajikan hangat
+Puding roti pisang|40|roti,pisang,susu|telur,keju|Sobek roti;Rendam dalam campuran susu;Tambahkan pisang;Panggang atau kukus sampai matang
+Smoothie pisang yogurt|5|pisang,yogurt|mangga,susu|Potong buah;Blender dengan yogurt;Sajikan segera
+Smoothie mangga susu|5|mangga,susu|pisang,yogurt|Potong mangga;Blender dengan susu;Sajikan dingin
+Salad buah yogurt|10|apel,yogurt|mangga,pepaya,semangka,jeruk,keju|Potong buah;Campur yogurt;Taburi keju
+Es buah segar|10|semangka,pepaya|mangga,apel,jeruk_nipis|Potong dadu buah;Beri perasan jeruk nipis;Sajikan dingin
+Jus jeruk wortel|10|jeruk,wortel|apel,jahe|Peras jeruk;Blender wortel dengan air jeruk;Saring bila perlu
+Rujak buah|15|mangga,timun|pepaya,apel,cabai_rawit|Potong buah;Haluskan cabai dan gula merah;Sajikan dengan sambal
+Sambal goreng kentang|35|kentang,cabai_merah,bawang_merah|santan,bawang_putih|Goreng kentang dadu;Tumis bumbu halus;Tambahkan santan;Campurkan kentang
+Sup tomat telur|15|tomat,telur|daun_bawang,bawang_bombay|Tumis tomat;Tambahkan air dan didihkan;Tuang telur kocok perlahan;Bumbui
+Tumis sawi bakso|15|sawi,bakso,bawang_putih|wortel,cabai_merah|Tumis bawang;Masukkan bakso;Tambahkan sawi dan sedikit air;Bumbui
