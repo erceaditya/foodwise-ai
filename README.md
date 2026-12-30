@@ -34,6 +34,21 @@ ollama pull qwen3:8b      # sekitar 5 GB, cocok untuk RAM 16 GB
 
 Bila terasa lambat: `ollama pull qwen3:4b`, lalu jalankan server dengan `OLLAMA_MODEL=qwen3:4b`.
 
+## Aplikasi Android
+
+Versi Android berjalan mandiri di HP (Android 9 atau lebih baru), tanpa server dan tanpa izin internet. GitHub Actions merakit APK setiap kali folder `android` berubah, lalu menerbitkannya di halaman **Releases**.
+
+Mesin pencocokan, menu, dan belanja dipindahkan ke `android/app/src/main/assets/mesin.js` dan menghasilkan keluaran yang sama dengan versi Python pada data uji. Pembacaan foto memakai Google ML Kit, bukan Tesseract, sehingga angka OCR pada `eval/hasil.json` tidak berlaku untuk Android. Pengenalan foto bahan (CLIP) dan variasi menu (LLM) hanya ada di versi web.
+
+APK ditandatangani dengan kunci demo publik (`android/demo.keystore`) dan hanya untuk uji coba.
+
+Setelah mengubah data bahan, resep, atau tampilan web:
+
+```bash
+python android/alat/ekspor_model.py
+python android/alat/buat_html.py
+```
+
 ## Tes dan evaluasi
 
 ```bash
@@ -61,5 +76,6 @@ backend/data    bahan.csv (45 bahan), resep.txt (40 resep)
 frontend        index.html
 eval            data uji, skrip, hasil.json
 tests           13 tes otomatis
+android         aplikasi Android mandiri
 docs            TEKNIS.md, DEPLOYMENT.md, MODEL_CARD.md, arsitektur
 ```
