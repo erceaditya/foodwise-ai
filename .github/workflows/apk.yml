@@ -1,0 +1,30 @@
+name: Buat APK
+on:
+  push:
+    branches: [main]
+    paths: ['android/**', '.github/workflows/apk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Rakit APK
+        working-directory: android
+        run: bash ./gradlew --no-daemon assembleDebug && cp app/build/outputs/apk/debug/app-debug.apk ../FoodWise-AI.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FoodWise-AI
+          path: FoodWise-AI.apk
+      - name: Terbitkan tautan unduhan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete apk --yes --cleanup-tag || true
+          gh release create apk FoodWise-AI.apk --target "$GITHUB_SHA" --title "FoodWise AI untuk Android" --notes "Versi uji coba. Android 9 atau lebih baru."
